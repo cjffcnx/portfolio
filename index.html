@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Srijan Gajurel — Computer Engineer</title>
+<meta name="description" content="Srijan Gajurel — Computer Engineering graduate and registered General Engineer in Kathmandu, Nepal. AI, cybersecurity and data analytics; youth leadership and internet governance." />
+<meta name="theme-color" content="#06070b" />
+<link rel="canonical" href="https://srijangajurel.com.np/" />
+
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Srijan Gajurel — Computer Engineer" />
+<meta property="og:description" content="Technology · Youth Leadership · Social Impact" />
+<meta property="og:url" content="https://srijangajurel.com.np/" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/css/styles.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%237c5cff'/><text y='70' x='50' text-anchor='middle' font-size='56' font-family='sans-serif' font-weight='700' fill='white'>S</text></svg>" />
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org","@type":"Person",
+  "name":"Srijan Gajurel",
+  "jobTitle":"Computer Engineer",
+  "email":"mailto:gsrijan02@gmail.com",
+  "url":"https://srijangajurel.com.np/",
+  "address":{"@type":"PostalAddress","addressLocality":"Kathmandu","addressCountry":"NP"},
+  "alumniOf":{"@type":"CollegeOrUniversity","name":"Nepal Engineering College, Pokhara University"},
+  "sameAs":["https://github.com/cjffcnx","https://www.linkedin.com/in/srijangajurel"]
+}
+</script>
+</head>
+
+<body>
+
+<!-- ============ ambient layers ============ -->
+<div class="aurora" aria-hidden="true">
+  <span class="aurora__blob aurora__blob--1"></span>
+  <span class="aurora__blob aurora__blob--2"></span>
+  <span class="aurora__blob aurora__blob--3"></span>
+</div>
+<canvas id="particles" class="particles" aria-hidden="true"></canvas>
+<div class="grain" aria-hidden="true"></div>
+<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+<div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+<!-- ============ nav ============ -->
+<header class="nav" id="nav">
+  <a href="#home" class="nav__brand">
+    <span class="nav__mark">SG</span>
+    <span class="nav__name">Srijan Gajurel</span>
+  </a>
+
+  <nav class="nav__pill" aria-label="Primary">
+    <span class="nav__indicator" id="navIndicator" aria-hidden="true"></span>
+    <a href="#about" class="nav__link">About</a>
+    <a href="#experience" class="nav__link">Experience</a>
+    <a href="#leadership" class="nav__link">Leadership</a>
+    <a href="#projects" class="nav__link">Projects</a>
+    <a href="#skills" class="nav__link">Skills</a>
+    <a href="#certifications" class="nav__link">Certificates</a>
+  </nav>
+
+  <a href="#contact" class="btn btn--sm btn--ghost nav__cta">Get in touch</a>
+
+  <button class="nav__burger" id="burger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span>
+  </button>
+</header>
+
+<div class="drawer" id="drawer" hidden>
+  <a href="#about">About</a>
+  <a href="#experience">Experience</a>
+  <a href="#leadership">Leadership</a>
+  <a href="#projects">Projects</a>
+  <a href="#skills">Skills</a>
+  <a href="#certifications">Certificates</a>
+  <a href="#research">Research</a>
+  <a href="#contact">Contact</a>
+</div>
+
+<nav class="rail" id="rail" aria-label="Section navigation">
+  <a href="#home" data-label="Home" aria-label="Go to Home"><i></i></a>
+  <a href="#about" data-label="About" aria-label="Go to About"><i></i></a>
+  <a href="#experience" data-label="Experience" aria-label="Go to Experience"><i></i></a>
+  <a href="#leadership" data-label="Leadership" aria-label="Go to Leadership"><i></i></a>
+  <a href="#projects" data-label="Projects" aria-label="Go to Projects"><i></i></a>
+  <a href="#skills" data-label="Skills" aria-label="Go to Skills"><i></i></a>
+  <a href="#certifications" data-label="Certificates" aria-label="Go to Certificates"><i></i></a>
+  <a href="#research" data-label="Research" aria-label="Go to Research"><i></i></a>
+  <a href="#contact" data-label="Contact" aria-label="Go to Contact"><i></i></a>
+</nav>
+
+<main>
+
+<!-- ============ hero ============ -->
+<section class="hero" id="home">
+  <div class="hero__inner">
+
+    <div class="hero__copy">
+      <p class="pill" data-reveal>
+        <span class="pill__dot"></span>
+        Open to full-time roles &amp; fellowships
+      </p>
+
+      <h1 class="hero__title" data-split>Srijan Gajurel</h1>
+
+      <p class="hero__role" data-reveal data-reveal-delay="120">
+        <span class="mono hero__roleLabel">&gt;</span>
+        <span id="roleRotator" class="hero__roleText">Computer Engineer</span>
+        <span class="caret" aria-hidden="true"></span>
+      </p>
+
+      <p class="hero__tagline" data-reveal data-reveal-delay="200">
+        <span>Technology</span><i>/</i><span>Youth Leadership</span><i>/</i><span>Social Impact</span>
+      </p>
+
+      <p class="hero__blurb" data-reveal data-reveal-delay="280">
+        Computer Engineering graduate and registered General Engineer in Kathmandu, Nepal —
+        working across artificial intelligence, cybersecurity and data analytics, and active
+        in youth leadership and internet governance.
+      </p>
+
+      <div class="hero__actions" data-reveal data-reveal-delay="360">
+        <a href="#projects" class="btn btn--primary">
+          <span>View my work</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="Srijan_Gajurel_cv.pdf" class="btn btn--ghost" download>
+          <span>Download CV</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M7 12l5 5 5-5M5 20h14"/></svg>
+        </a>
+      </div>
+
+      <ul class="hero__social" data-reveal data-reveal-delay="420">
+        <li><a href="https://github.com/cjffcnx" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48l-.01-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.86l-.01 2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg></a></li>
+        <li><a href="https://www.linkedin.com/in/srijangajurel" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M4.98 3.5A2.5 2.5 0 1 1 2.5 6 2.5 2.5 0 0 1 4.98 3.5zM3 8.98h4V21H3zM9.5 8.98h3.83v1.64h.05a4.2 4.2 0 0 1 3.78-2.08c4.04 0 4.79 2.66 4.79 6.12V21h-4v-5.47c0-1.3-.02-2.98-1.82-2.98-1.83 0-2.11 1.42-2.11 2.89V21h-4z"/></svg></a></li>
+        <li><a href="mailto:gsrijan02@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18v14H3z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m3 6 9 7 9-7" fill="none" stroke="currentColor" stroke-width="2"/></svg></a></li>
+      </ul>
+    </div>
+
+    <!-- ---- 3D stage ---- -->
+    <div class="hero__stage" data-reveal data-reveal-delay="200">
+      <div class="orbit" id="orbit">
+
+        <!-- 3D ring layer (CSS 3D, preserve-3d) -->
+        <div class="orbit__space" id="orbitSpace" aria-hidden="true">
+          <span class="orbit__ring orbit__ring--1"></span>
+          <span class="orbit__ring orbit__ring--2"></span>
+          <span class="orbit__ring orbit__ring--3"></span>
+        </div>
+        <span class="orbit__glow" aria-hidden="true"></span>
+
+        <!-- centre: rotating globe, drawn by orbit.js -->
+        <div class="orbit__core">
+          <canvas id="globe" class="orbit__globe" role="img"
+                  aria-label="Rotating globe marking Kathmandu, Nepal"></canvas>
+        </div>
+
+        <!-- labels, positioned each frame by orbit.js -->
+        <div class="orbit__nodes" id="orbitNodes"></div>
+
+        <div class="orbit__badge mono">
+          <span class="stage__pulse"></span> interactive · drag to orbit
+        </div>
+
+        <!--
+          SPLINE SLOT
+          Prefer a Spline scene here? Export → "Viewer / Code", copy the
+          .splinecode URL, then replace this whole .orbit block with:
+
+          <script type="module" src="https://unpkg.com/@splinetool/viewer@1.9.82/build/spline-viewer.js"></script>
+          <spline-viewer url="PASTE_YOUR_SCENE_URL_HERE.splinecode"></spline-viewer>
+        -->
+      </div>
+
+      <div class="hero__chips">
+        <span class="chip">AI / ML</span>
+        <span class="chip">Cybersecurity</span>
+        <span class="chip">Data Analytics</span>
+        <span class="chip">Internet Governance</span>
+      </div>
+    </div>
+
+  </div>
+
+  <a href="#about" class="scrollcue" aria-label="Scroll to about">
+    <span class="scrollcue__line"></span>
+    <span class="mono">scroll</span>
+  </a>
+</section>
+
+<!-- ============ marquee ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track" id="marqueeTrack">
+    <span>Python</span><i>✦</i><span>MERN Stack</span><i>✦</i><span>Generative AI</span><i>✦</i>
+    <span>RAG</span><i>✦</i><span>FAISS</span><i>✦</i><span>Hugging Face</span><i>✦</i>
+    <span>SQL</span><i>✦</i><span>Tableau</span><i>✦</i><span>LLM Security</span><i>✦</i>
+    <span>Data Analytics</span><i>✦</i><span>Prompt Injection Research</span><i>✦</i>
+  </div>
+</div>
+
+<!-- ============ about ============ -->
+<section class="section" id="about">
+  <div class="wrap">
+    <header class="shead" data-reveal>
+      <span class="shead__num mono">01</span>
+      <h2 class="shead__title">About</h2>
+      <span class="shead__rule"></span>
+    </header>
+
+    <div class="about">
+      <div class="about__text">
+        <p class="lead" data-reveal>
+          I&rsquo;m a Computer Engineering graduate from Nepal with interests in
+          artificial intelligence, cybersecurity, data analytics, internet governance,
+          digital inclusion and responsible technology.
+        </p>
+        <p data-reveal data-reveal-delay="80">
+          My academic background has given me a foundation in computing and engineering.
+          Alongside my education, I have gained practical experience in technical operations,
+          database management, data verification, documentation, customer communication
+          and digital systems.
+        </p>
+        <p data-reveal data-reveal-delay="140">
+          Beyond technical work, I actively participate in youth leadership, community
+          development, international programs and technology-related initiatives. I have
+          worked with youth groups, contributed to online volunteering initiatives,
+          participated in international learning programs and helped organise technology
+          education activities.
+        </p>
+        <p data-reveal data-reveal-delay="200">
+          I enjoy learning new technologies, building practical solutions, sharing knowledge,
+          collaborating with people from different backgrounds, and exploring how technology
+          can create positive social change.
+        </p>
+
+        <h3 class="subhead subhead--tight" data-reveal data-reveal-delay="240">Languages</h3>
+        <ul class="langs" data-reveal data-reveal-delay="260">
+          <li><b>Nepali</b><span>Native proficiency</span></li>
+          <li><b>English</b><span>Professional · EF SET certified</span></li>
+          <li><b>Hindi</b><span>Fluent proficiency</span></li>
+        </ul>
+      </div>
+
+      <aside class="glance card card--spot" data-reveal data-reveal-delay="120">
+        <figure class="portrait">
+          <img src="assets/img/srijan.png" alt="Portrait of Srijan Gajurel" width="560" height="560"
+               loading="lazy" onerror="this.closest('.portrait').classList.add('is-empty');this.remove();" />
+          <figcaption class="portrait__ph mono">
+            <span>Photo slot</span>
+            <span class="portrait__path">assets/img/srijan.webp</span>
+          </figcaption>
+        </figure>
+
+        <h3 class="glance__title mono">At a glance</h3>
+        <dl class="glance__list">
+          <div><dt>Based in</dt><dd>Kathmandu, Nepal</dd></div>
+          <div><dt>Degree</dt><dd>B.E. Computer Engineering<span>Feb 2022 — Mar 2026</span></dd></div>
+          <div><dt>Institution</dt><dd><a class="extlink" href="https://nec.edu.np/" target="_blank" rel="noopener">Nepal Engineering College</a><span>Pokhara University</span></dd></div>
+          <div><dt>CGPA</dt><dd>3.33 / 4.00</dd></div>
+          <div><dt>Licence</dt><dd>Registered General Engineer<span>Passed Jul 2026 &middot; <a class="extlink" href="https://nec.gov.np/" target="_blank" rel="noopener">Nepal Engineering Council</a></span></dd></div>
+        </dl>
+
+        <div class="stats">
+          <div class="stat"><b class="count" data-count="3.33" data-decimals="2">0</b><small>CGPA</small></div>
+          <div class="stat"><b class="count" data-count="4">0</b><small>Projects</small></div>
+          <div class="stat"><b class="count" data-count="100" data-suffix="+">0</b><small>Certificates</small></div>
+          <div class="stat"><b class="count" data-count="9" data-suffix="+">0</b><small>Global programs</small></div>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ experience ============ -->
+<section class="section" id="experience">
+  <div class="wrap">
+    <header class="shead" data-reveal>
+      <span class="shead__num mono">02</span>
+      <h2 class="shead__title">Experience</h2>
+      <span class="shead__rule"></span>
+    </header>
+
+    <ol class="timeline">
+      <li class="tl" data-reveal>
+        <span class="tl__dot" aria-hidden="true"></span>
+        <div class="tl__card card card--spot">
+          <div class="tl__top">
+            <h3>Sales / Branding Representative</h3>
+            <a class="tag tag--link" href="https://pathao.com/np/" target="_blank" rel="noopener">Pathao <span aria-hidden="true">&#8599;</span></a>
+            <span class="when mono">Sep — Oct 2026 · Kathmandu</span>
+          </div>
+          <ul class="bullets">
+            <li>Handled communication and follow-ups with up to 150 taxi and rider customers per day for taxi branding campaigns.</li>
+            <li>Explained service offers, requirements and processes, and responded to customer questions and concerns.</li>
+            <li>Followed up with interested customers and coordinated with internal team members.</li>
+            <li>Built practical experience in customer service, objection handling and sales outreach.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="tl" data-reveal data-reveal-delay="80">
+        <span class="tl__dot" aria-hidden="true"></span>
+        <div class="tl__card card card--spot">
+          <div class="tl__top">
+            <h3>Technical Operations Assistant</h3>
+            <span class="tag">DB Nexio Pvt. Ltd.</span>
+            <span class="when mono">Aug — Sep 2026 · Bhaktapur</span>
+          </div>
+          <ul class="bullets">
+            <li>Completed a one-month work experience program in the IT and operations division.</li>
+            <li>Managed digital databases, performed data verification and supported secure record-keeping.</li>
+            <li>Provided technical support, software troubleshooting and digital workflow assistance.</li>
+            <li>Handled internal digital communication and system documentation.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="tl" data-reveal data-reveal-delay="160">
+        <span class="tl__dot" aria-hidden="true"></span>
+        <div class="tl__card card card--spot">
+          <div class="tl__top">
+            <h3>Professional Development Intern</h3>
+            <span class="tag">Nobel Learning PBC</span>
+            <span class="when mono">Jun 2024 — Jan 2026 · Remote</span>
+          </div>
+          <ul class="bullets">
+            <li>Completed professional development activities in communication, leadership, teamwork and client-facing business skills.</li>
+            <li>Developed collaboration, presentation and coordination skills through structured, team-based initiatives.</li>
+            <li>Contributed to technology-focused community activities, including Nobel TechQuest, as part of the organizing team.</li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="tl" data-reveal data-reveal-delay="240">
+        <span class="tl__dot" aria-hidden="true"></span>
+        <div class="tl__card card card--spot">
+          <div class="tl__top">
+            <h3>Web Developer Intern</h3>
+            <span class="tag">ITIntern</span>
+            <span class="when mono">Sep 2024 · Remote</span>
+          </div>
+          <ul class="bullets">
+            <li>Built web applications with HTML, CSS, JavaScript and PHP in a structured internship program.</li>
+            <li>Submitted 4 projects and completed 4 technical assessments, ranking 2nd among interns.</li>
+          </ul>
+        </div>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ leadership ============ -->
+<section class="section" id="leadership">
+  <div class="wrap">
+    <header class="shead" data-reveal>
+      <span class="shead__num mono">03</span>
+      <h2 class="shead__title">Leadership &amp; international engagement</h2>
+      <span class="shead__rule"></span>
+    </header>
+
+    <div class="roles">
+      <article class="role card card--spot card--border" data-reveal>
+        <span class="role__badge mono">Vice-President</span>
+        <h3>Nobel Tech Explorers Club</h3>
+        <p class="when mono">2026 — Present · Kathmandu</p>
+        <ul class="bullets">
+          <li>Support technology-focused initiatives, student engagement and practical skill development.</li>
+          <li>Led an AI, Machine Learning and Data Science Fundamentals session covering core concepts, real-world applications and interactive activities.</li>
+        </ul>
+      </article>
+
+      <article class="role card card--spot card--border" data-reveal data-reveal-delay="90">
+        <span class="role__badge mono">Membership Chair</span>
+        <h3>Rotaract Club of Pashupati Kathmandu</h3>
+        <p class="when mono">Jan 2024 — Jun 2025 · Kathmandu</p>
+        <ul class="bullets">
+          <li>Coordinated membership activities, communication and participation in community programs.</li>
+          <li>Collaborated with a team of 20+ members to support club events and community initiatives.</li>
+        </ul>
+      </article>
+
+      <article class="role card card--spot card--border" data-reveal data-reveal-delay="180">
+        <span class="role__badge mono">Organizing team lead</span>
+        <h3>Nobel TechQuest</h3>
+        <p class="when mono">Dec 11 — 12, 2025 · Nobel Learning PBC</p>
+        <ul class="bullets">
+          <li>Contributed to event planning, team coordination and delivery of a technology-focused community event.</li>
+        </ul>
+      </article>
+    </div>
+
+    <h3 class="subhead" data-reveal>Selected achievements</h3>
+    <div class="achievements">
+      <article class="ach card card--spot" data-reveal>
+        <span class="ach__k mono">Selected participant</span>
+        <h4>APyIGF &amp; APrIGF 2026</h4>
+        <p class="ach__links">
+          <a class="extlink" href="https://yigf.asia/" target="_blank" rel="noopener">APyIGF</a>
+          <a class="extlink" href="https://ap.rigf.asia/" target="_blank" rel="noopener">APrIGF</a>
+          <a class="extlink" href="https://2026.aprigf.asia/" target="_blank" rel="noopener">APrIGF 2026</a>
+        </p>
+        <p class="when mono">Oct 3 — 7, 2026 · Kathmandu</p>
+        <p>Selected for two Asia-Pacific internet governance forums with seven days of accommodation support. Contributed to the youth statement on AI and misinformation, and gave feedback on the regional synthesis document.</p>
+      </article>
+      <article class="ach card card--spot" data-reveal data-reveal-delay="70">
+        <span class="ach__k mono">Full scholarship</span>
+        <h4><a class="extlink" href="https://dlytica.com/" target="_blank" rel="noopener">Dlytica Academy</a></h4>
+        <p class="when mono">Apr 27, 2026</p>
+        <p>Awarded a full scholarship through a competitive selection exam for a 3-month Data Analytics with AI training and internship program.</p>
+      </article>
+      <article class="ach card card--spot" data-reveal data-reveal-delay="140">
+        <span class="ach__k mono">Licensed</span>
+        <h4><a class="extlink" href="https://nec.gov.np/" target="_blank" rel="noopener">Engineering License Examination</a></h4>
+        <p class="when mono">Jul 6, 2026</p>
+        <p>Passed the engineering licensing examination and qualified as a registered General Engineer.</p>
+      </article>
+      <article class="ach card card--spot" data-reveal data-reveal-delay="210">
+        <span class="ach__k mono">Top performer</span>
+        <h4>NCEAC-HEC Generative AI Training</h4>
+        <p class="when mono">Cohort 2 · Jan — Feb 2026</p>
+        <p>Recognised as a Top Performer in the Generative AI training program.</p>
+      </article>
+      <article class="ach card card--spot" data-reveal data-reveal-delay="280">
+        <span class="ach__k mono">Completed</span>
+        <h4><a class="extlink" href="https://www.aspireleaders.org/" target="_blank" rel="noopener">ASPIRE Leaders Program</a></h4>
+        <p class="when mono">Cohort 5 · Oct — Dec 2025</p>
+        <p>Completed the leadership program alongside 9,988 participants selected from 54,337 students, focused on personal growth, problem-solving and community impact.</p>
+      </article>
+      <article class="ach card card--spot" data-reveal data-reveal-delay="350">
+        <span class="ach__k mono">Champion</span>
+        <h4><a class="extlink" href="https://onemillionleadersasia.org/" target="_blank" rel="noopener">One Million Leaders Asia (OMLAS)</a></h4>
+        <p class="when mono">Nov — Dec 2025</p>
+        <p>Selected as an OMLAS Champion and completed the fellowship program.</p>
+      </article>
+    </div>
+
+    <h3 class="subhead" data-reveal>Programs &amp; participation</h3>
+    <p class="note" data-reveal>Listed by actual status — selected participant, participant, or volunteer.</p>
+
+    <div class="grid-chroma">
+      <article class="prog card card--spot" data-reveal>
+        <span class="prog__kind mono">Selected participant</span>
+        <h4><a class="extlink" href="https://kectil.com/" target="_blank" rel="noopener">Kectil Program</a></h4><p class="when mono">2027</p>
+      </article>
+      <article class="prog card card--spot" data-reveal data-reveal-delay="50">
+        <span class="prog__kind mono">Selected participant</span>
+        <h4><a class="extlink" href="https://netmission.asia/" target="_blank" rel="noopener">NetMission Academy</a></h4><p class="when mono">2026 — 27</p>
+      </article>
+      <article class="prog card card--spot" data-reveal data-reveal-delay="100">
+        <span class="prog__kind mono">Volunteer</span>
+        <h4><a class="extlink" href="https://www.unv.org/become-online-volunteer" target="_blank" rel="noopener">United Nations Online Volunteering</a></h4><p class="when mono">&nbsp;</p>
+      </article>
+      <article class="prog card card--spot" data-reveal data-reveal-delay="150">
+        <span class="prog__kind mono">Participant</span>
+        <h4><a class="extlink" href="https://youth.world-food-forum.org/" target="_blank" rel="noopener">World Food Forum Youth Initiative</a></h4><p class="when mono">&nbsp;</p>
+      </article>
+      <article class="prog card card--spot" data-reveal data-reveal-delay="200">
+        <span class="prog__kind mono">Participant</span>
+        <h4>Responsible technology &amp; AI youth initiatives</h4><p class="when mono">&nbsp;</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ projects ============ -->
+<section class="section" id="projects">
+  <div class="wrap">
+    <header class="shead" data-reveal>
+      <span class="shead__num mono">04</span>
+      <h2 class="shead__title">Projects</h2>
+      <span class="shead__rule"></span>
+    </header>
+
+    <div class="projects">
+
+      <article class="proj proj--lead card card--spot card--border" data-tilt data-reveal>
+        <div class="proj__media">
+          <img src="assets/img/projects/blood-axis.webp" alt="Blood Axis blood bank management system interface" loading="lazy" decoding="async"
+               onerror="this.closest('.proj__media').classList.add('is-empty');this.remove();" />
+          <div class="proj__ph mono">
+            <span>Screenshot slot</span>
+            <span class="proj__path">assets/img/projects/blood-axis.webp</span>
+          </div>
+        </div>
+        <div class="proj__body">
+          <div class="proj__top">
+            <span class="proj__index mono">01</span>
+            <h3>Blood Axis</h3>
+            <span class="tag tag--live">Live</span>
+          </div>
+          <p class="when mono">Final year project &middot; Apr 2025 &mdash; Mar 2026</p>
+          <p>
+            A blood bank management system built on the MERN stack with Python services &mdash;
+            donor registration, blood requests and stock tracking, plus a retrieval-augmented
+            voice chatbot.
+          </p>
+          <ul class="bullets">
+            <li>Digital platform for donor registration, blood requests and stock tracking.</li>
+            <li>RAG-based voice chatbot using Sentence Transformers, FAISS and Groq.</li>
+            <li>ARIMA demand forecasting module &mdash; <em>a prototype, not a production forecasting system.</em></li>
+          </ul>
+          <ul class="stackrow">
+            <li><img src="assets/img/tech/mongodb.svg" alt="MongoDB logo" width="15" height="15" loading="lazy" decoding="async" />MongoDB</li>
+            <li><img src="assets/img/tech/express.svg" alt="Express logo" width="15" height="15" loading="lazy" decoding="async" />Express</li>
+            <li><img src="assets/img/tech/react.svg" alt="React logo" width="15" height="15" loading="lazy" decoding="async" />React</li>
+            <li><img src="assets/img/tech/nodedotjs.svg" alt="Node logo" width="15" height="15" loading="lazy" decoding="async" />Node</li>
+            <li><img src="assets/img/tech/python.svg" alt="Python logo" width="15" height="15" loading="lazy" decoding="async" />Python</li>
+            <li>FAISS</li>
+            <li>Sentence Transformers</li>
+            <li>Groq</li>
+          </ul>
+          <div class="proj__links">
+            <a class="btn btn--sm btn--primary" href="https://frontend-y3aj.onrender.com/" target="_blank" rel="noopener">
+              Live site
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <a class="btn btn--sm btn--ghost" href="https://github.com/cjffcnx/Blood-Axis-MERN" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="btn__gh"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48l-.01-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.86l-.01 2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg> Repository
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj card card--spot card--border" data-tilt data-reveal data-reveal-delay="80">
+        <div class="proj__media proj__media--top">
+          <img src="assets/img/projects/dropee.png" alt="Dropee file sharing platform interface" loading="lazy" decoding="async"
+               onerror="this.closest('.proj__media').classList.add('is-empty');this.remove();" />
+          <div class="proj__ph mono">
+            <span></span>
+            <span class="proj__path">assets/img/projects/dropee.webp</span>
+          </div>
+        </div>
+        <div class="proj__body">
+          <div class="proj__top">
+            <span class="proj__index mono">02</span>
+            <h3>Dropee</h3>
+            <span class="tag tag--live">Live</span>
+          </div>
+          <p class="when mono">Feb &mdash; Mar 2026</p>
+          <p>
+            A link-based file sharing platform &mdash; upload a file, get a unique shareable link.
+            Built on the MERN stack.
+          </p>
+          <ul class="bullets">
+            <li>File upload and storage.</li>
+            <li>Unique shareable-link generation.</li>
+          </ul>
+          <ul class="stackrow">
+            <li><img src="assets/img/tech/react.svg" alt="React logo" width="15" height="15" loading="lazy" decoding="async" />React</li>
+            <li><img src="assets/img/tech/nodedotjs.svg" alt="Node logo" width="15" height="15" loading="lazy" decoding="async" />Node</li>
+            <li><img src="assets/img/tech/express.svg" alt="Express logo" width="15" height="15" loading="lazy" decoding="async" />Express</li>
+            <li><img src="assets/img/tech/mongodb.svg" alt="MongoDB logo" width="15" height="15" loading="lazy" decoding="async" />MongoDB</li>
+          </ul>
+          <div class="proj__links">
+            <a class="btn btn--sm btn--primary" href="https://dropee-frontend.onrender.com/" target="_blank" rel="noopener">
+              Live site
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+            <a class="btn btn--sm btn--ghost" href="https://github.com/cjffcnx/Dropee" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="btn__gh"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48l-.01-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.53 2.36 1.09 2.93.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.94.36.31.68.92.68 1.86l-.01 2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/></svg> Repository
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj card card--spot card--border" data-tilt data-reveal data-reveal-delay="140">
+        <div class="proj__media proj__media--top">
+          <img src="assets/img/projects/ai-career-guidance.webp" alt="AI Career Guidance Tool running on Hugging Face Spaces" loading="lazy" decoding="async"
+               onerror="this.closest('.proj__media').classList.add('is-empty');this.remove();" />
+          <div class="proj__ph mono">
+            <span>Screenshot slot</span>
+            <span class="proj__path">assets/img/projects/ai-career-guidance.webp</span>
+          </div>
+        </div>
+        <div class="proj__body">
+          <div class="proj__top">
+            <span class="proj__index mono">03</span>
+            <h3>AI Career Guidance Tool</h3>
+            <span class="tag">Team of 5</span>
+          </div>
+          <p class="when mono">Feb &mdash; Mar 2026</p>
+          <p>
+            A tool that maps a user&rsquo;s interests and goals to career paths and the skills
+            they require. Built collaboratively by a five-member team.
+          </p>
+          <ul class="stackrow">
+            <li><img src="assets/img/tech/python.svg" alt="Python logo" width="15" height="15" loading="lazy" decoding="async" />Python</li>
+            <li><img src="assets/img/tech/huggingface.svg" alt="Hugging Face Spaces logo" width="15" height="15" loading="lazy" decoding="async" />Hugging Face Spaces</li>
+            <li>Generative AI</li>
+          </ul>
+          <div class="proj__links">
+            <a class="btn btn--sm btn--primary" href="https://huggingface.co/spaces/sreejang/AI_Career_Guidance" target="_blank" rel="noopener">
+              Live demo
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <article class="proj card card--spot card--border" data-tilt data-reveal data-reveal-delay="200">
+        <div class="proj__body">
+          <div class="proj__top">
+            <span class="proj__index mono">04</span>
+            <h3>AI Security Research</h3>
+            <span class="tag">Ongoing study</span>
+          </div>
+          <p class="when mono">Self-directed</p>
+          <p>
+            Research and learning in AI security, carried out locally and privately.
+            This is study and experimentation &mdash; not professional security consulting.
+          </p>
+          <ul class="bullets">
+            <li>LLM security and system prompt leakage.</li>
+            <li>Prompt injection and social engineering techniques.</li>
+            <li>Privacy-focused local testing.</li>
+            <li>AI model security evaluation.</li>
+          </ul>
+          <ul class="stackrow">
+            <li>LLM Security</li>
+            <li>Red-teaming basics</li>
+            <li>Local models</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- ============ skills ============ -->
+<section class="section" id="skills">
+  <div class="wrap">
+    <header class="shead" data-reveal>
+      <span class="shead__num mono">05</span>
+      <h2 class="shead__title">Technical skills</h2>
+      <span class="shead__rule"></span>
+    </header>
+
+    <div class="skills">
+      <article class="skill card card--spot" data-reveal>
+        <h3><span class="skill__ico">&lt;/&gt;</span> Programming &amp; Development</h3>
+        <ul><li><img src="assets/img/tech/python.svg" alt="Python logo" width="15" height="15" loading="lazy" decoding="async" />Python</li><li><img src="assets/img/tech/javascript.svg" alt="JavaScript logo" width="15" height="15" loading="lazy" decoding="async" />JavaScript</li><li><img src="assets/img/tech/react.svg" alt="React logo" width="15" height="15" loading="lazy" decoding="async" />React</li><li><img src="assets/img/tech/nodedotjs.svg" alt="Node / Express logo" width="15" height="15" loading="lazy" decoding="async" />Node / Express</li><li><img src="assets/img/tech/php.svg" alt="PHP logo" width="15" height="15" loading="lazy" decoding="async" />PHP</li><li><img src="assets/img/tech/html5.svg" alt="HTML / CSS logo" width="15" height="15" loading="lazy" decoding="async" />HTML / CSS</li><li><img src="assets/img/tech/github.svg" alt="Git and GitHub logo" width="15" height="15" loading="lazy" decoding="async" />Git &amp; GitHub</li></ul>
+      </article>
+
+      <article class="skill card card--spot" data-reveal data-reveal-delay="60">
+        <h3><span class="skill__ico">◈</span> Artificial Intelligence</h3>
+        <ul><li>Machine Learning fundamentals</li><li>Generative AI</li><li>Retrieval-Augmented Generation</li><li><img src="assets/img/tech/huggingface.svg" alt="Hugging Face logo" width="15" height="15" loading="lazy" decoding="async" />Hugging Face</li><li>Sentence Transformers</li><li>FAISS</li></ul>
+      </article>
+
+      <article class="skill card card--spot" data-reveal data-reveal-delay="120">
+        <h3><span class="skill__ico">▦</span> Data &amp; Analytics</h3>
+        <ul><li>SQL</li><li><img src="assets/img/tech/mysql.svg" alt="MySQL logo" width="15" height="15" loading="lazy" decoding="async" />MySQL</li><li><img src="assets/img/tech/mongodb.svg" alt="MongoDB logo" width="15" height="15" loading="lazy" decoding="async" />MongoDB</li><li>Data Analytics</li><li>Data Visualisation</li><li>Tableau</li><li>Google Sheets</li></ul>
+      </article>
+
+      <article class="skill card card--spot" data-reveal data-reveal-delay="180">
+        <h3><span class="skill__ico">⛨</span> Cybersecurity</h3>
+        <ul><li>AI Security fundamentals</li><li>LLM Security</li><li>Prompt Injection Research</li><li>Security Testing</li></ul>
+      </article>
+
+      <article class="skill card card--spot" data-reveal data-reveal-delay="240">
+        <h3><span class="skill__ico">⚙</span> Operations</h3>
+        <ul><li>Technical Operations</li><li>Database Management</li><li>Data Verification</li><li>Digital Record Keeping</li><li>Documentation</li><li>Microsoft Office</li><li>Google Workspace</li></ul>
+      </article>
+
+      <article class="skill card card--spot skill--wide" data-reveal data-reveal-delay="300">
+        <h3><span class="skill__ico">✦</span> Professional</h3>
+        <ul><li>Communication</li><li>Research</li><li>Team Collaboration</li><li>Leadership</li><li>Problem Solving</li><li>Time Management</li><li>Attention to Detail</li><li>Client Coordination</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ certifications ============ -->
+<section class="section" id="certifications">
+  <div class="wrap">
+    <header class="shead" data-reveal>
+      <span class="shead__num mono">06</span>
+      <h2 class="shead__title">Certifications</h2>
+      <span class="shead__rule"></span>
+    </header>
+    <p class="note" data-reveal>100+ certifications completed. Selected relevant credentials below.</p>
+
+    <ul class="certs">
+      <li class="cert" data-reveal>
+        <span class="cert__i mono">01</span>
+        <div class="cert__b">
+          <h3>Data Analytics with AI — Training &amp; Internship</h3>
+          <p>Dlytica Academy <span class="dot">·</span> <em>Full scholarship</em></p>
+        </div>
+        <!-- TODO: add verification link when available -->
+        <a class="cert__v mono" href="https://www.dlytica.com/dlytica-academy/scholarship-awardees" target="_blank" rel="noopener" title="Open the credential to verify">Verify <span aria-hidden="true">&#8599;</span></a>
+      </li>
+      <li class="cert" data-reveal data-reveal-delay="40">
+        <span class="cert__i mono">02</span>
+        <div class="cert__b">
+          <h3>Generative AI Training — Cohort 2</h3>
+          <p>NCEAC-HEC <span class="dot">·</span> <em>Top Performer</em></p>
+        </div>
+        <a class="cert__v mono" href="https://quiz.ideagist.com/ideagist-certificate/?cert_hash=3cbe803e062c1c61" target="_blank" rel="noopener" title="Open the credential to verify">Verify <span aria-hidden="true">&#8599;</span></a>
+      </li>
+      <li class="cert" data-reveal data-reveal-delay="80">
+        <span class="cert__i mono">03</span>
+        <div class="cert__b"><h3>Google AI Essentials</h3><p>Google <span class="dot">·</span> Coursera</p></div>
+        <a class="cert__v mono" href="https://www.coursera.org/account/accomplishments/specialization/certificate/JARLK9XM0Y6X" target="_blank" rel="noopener" title="Open the credential to verify">Verify <span aria-hidden="true">&#8599;</span></a>
+      </li>
+      <li class="cert" data-reveal data-reveal-delay="120">
+        <span class="cert__i mono">04</span>
+        <div class="cert__b"><h3>OCI 2025 Certified AI Foundations Associate</h3><p>Oracle</p></div>
+        <a class="cert__v mono" href="https://catalog-education.oracle.com/ords/certview/sharebadge?id=87B5BE9C38B9A858BB66A58D054ABB19038861CA37260614A6A4DA930D61AF32" target="_blank" rel="noopener" title="Open the credential to verify">Verify <span aria-hidden="true">&#8599;</span></a>
+      </li>
+      <li class="cert" data-reveal data-reveal-delay="160">
+        <span class="cert__i mono">05</span>
+        <div class="cert__b"><h3>Google Data Analytics with Python</h3><p>Google <span class="dot">·</span> Coursera</p></div>
+        <a class="cert__v mono" href="https://www.coursera.org/account/accomplishments/specialization/5HSRYUDZZG7Q" target="_blank" rel="noopener" title="Open the credential to verify">Verify <span aria-hidden="true">&#8599;</span></a>
+      </li>
+      <li class="cert" data-reveal data-reveal-delay="200">
+        <span class="cert__i mono">06</span>
+        <div class="cert__b"><h3>Technical Support Fundamentals</h3><p>Google <span class="dot">·</span> Coursera</p></div>
+        <a class="cert__v mono" href="https://www.coursera.org/account/accomplishments/verify/D77TM2ON7MHI" target="_blank" rel="noopener" title="Open the credential to verify">Verify <span aria-hidden="true">&#8599;</span></a>
+      </li>
+      <li class="cert" data-reveal data-reveal-delay="240">
+        <span class="cert__i mono">07</span>
+        <div class="cert__b"><h3>Data Analytics Job Simulation</h3><p>Deloitte Australia <span class="dot">·</span> Forage</p></div>
+        <a class="cert__v mono" href="https://www.theforage.com/completion-certificates/9PBTqmSxAf6zZTseP/io9DzWKe3PTsiS6GG_9PBTqmSxAf6zZTseP_m23bCWzdGnZ7aBn9A_1779194965521_completion_certificate.pdf" target="_blank" rel="noopener" title="Open the credential to verify">Verify <span aria-hidden="true">&#8599;</span></a>
+      </li>
+      <li class="cert" data-reveal data-reveal-delay="280">
+        <span class="cert__i mono">08</span>
+        <div class="cert__b"><h3>Business Communication and AI for Professionals</h3><p>ILMx</p></div>
+        <a class="cert__v mono" href="https://ilmx.org/certificates/968367f56bd9479a8cee928a14b70623" target="_blank" rel="noopener" title="Open the credential to verify">Verify <span aria-hidden="true">&#8599;</span></a>
+      </li>
+      <li class="cert" data-reveal data-reveal-delay="320">
+        <span class="cert__i mono">09</span>
+        <div class="cert__b"><h3>Full Stack Web Development</h3><p>Clouds Web Nepal</p></div>
+        <a class="cert__v mono cert__v--li" href="https://www.linkedin.com/in/srijangajurel/overlay/1796292603798/single-media-viewer/?profileId=ACoAADLNtVsB0j7q8-TqQ0NRGqWJrd4r0AutjkM" target="_blank" rel="noopener" title="Opens the credential on LinkedIn (sign-in required)">LinkedIn <span aria-hidden="true">&#8599;</span></a>
+      </li>
+    </ul>
+    <p class="note" data-reveal>
+      Certificate images and verification links to be added. Full list available on request.
+    </p>
+  </div>
+</section>
+
+<!-- ============ research ============ -->
+<section class="section" id="research">
+  <div class="wrap">
+    <header class="shead" data-reveal>
+      <span class="shead__num mono">07</span>
+      <h2 class="shead__title">Research &amp; interests</h2>
+      <span class="shead__rule"></span>
+    </header>
+    <p class="lead lead--center" data-reveal>
+      The areas I want to keep exploring — through research, fellowships and collaboration.
+    </p>
+
+    <div class="interests">
+      <article class="int card card--spot" data-reveal><h3>Artificial Intelligence</h3><p>Responsible and practical AI.</p></article>
+      <article class="int card card--spot" data-reveal data-reveal-delay="50"><h3>Cybersecurity &amp; AI Safety</h3><p>Securing models and the systems around them.</p></article>
+      <article class="int card card--spot" data-reveal data-reveal-delay="100"><h3>Internet Governance</h3><p>Digital policy and multistakeholder processes.</p></article>
+      <article class="int card card--spot" data-reveal data-reveal-delay="150"><h3>Digital Rights &amp; Inclusion</h3><p>Access, equity and meaningful connectivity.</p></article>
+      <article class="int card card--spot" data-reveal data-reveal-delay="200"><h3>Data Analytics</h3><p>Turning data into decisions.</p></article>
+      <article class="int card card--spot" data-reveal data-reveal-delay="250"><h3>Technology for Social Impact</h3><p>Solutions that reach communities.</p></article>
+      <article class="int card card--spot" data-reveal data-reveal-delay="300"><h3>Youth in Tech Policy</h3><p>Getting young voices into the room.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ contact ============ -->
+<section class="section section--contact" id="contact">
+  <div class="wrap">
+    <div class="cta card card--border" data-reveal>
+      <p class="mono cta__eyebrow">Let&rsquo;s build something</p>
+      <h2 class="cta__title">Open to roles, research and collaboration.</h2>
+      <p class="cta__sub">
+        Whether it&rsquo;s a graduate engineering role, operations or technical support, a
+        fellowship, a research group or a youth-led initiative — I&rsquo;d be glad to hear from you.
+      </p>
+      <div class="cta__actions">
+        <a class="btn btn--primary btn--lg" href="mailto:gsrijan02@gmail.com">
+          <span>gsrijan02@gmail.com</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M12 5l7 7-7 7"/></svg>
+        </a>
+        <a class="btn btn--ghost btn--lg" href="https://www.linkedin.com/in/srijangajurel" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn btn--ghost btn--lg" href="https://github.com/cjffcnx" target="_blank" rel="noopener">GitHub</a>
+      </div>
+      <p class="cta__loc mono">Kathmandu, Nepal <span class="dot">·</span> <span id="localTime">—</span> local time</p>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__in">
+    <p>&copy; <span id="year">2026</span> Srijan Gajurel</p>
+    <p class="mono">Technology <span class="dot">·</span> Youth Leadership <span class="dot">·</span> Social Impact</p>
+    <a href="#home" class="foot__top">Back to top ↑</a>
+  </div>
+</footer>
+
+<script src="assets/js/globe-data.js" defer></script>
+<script src="assets/js/orbit.js" defer></script>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
